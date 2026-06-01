@@ -1,0 +1,1 @@
+@include('waste-routing.layout')
